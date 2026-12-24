@@ -4,8 +4,8 @@ queue_rules:
       - label = db113-go
     merge_conditions:
       - base = main
-  - name: db113hold
+  - name: db113wait
     queue_conditions:
-      - label = db113-hold-go
+      - label = db113-wait-go
     merge_conditions:
-      - label = db113-hold-merge
+      - check-success = db113-gate
