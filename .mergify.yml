@@ -1,0 +1,6 @@
+queue_rules:
+  - name: db113
+    queue_conditions:
+      - label = db113-go
+    merge_conditions:
+      - base = main
