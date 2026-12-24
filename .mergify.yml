@@ -4,3 +4,8 @@ queue_rules:
       - label = db113-go
     merge_conditions:
       - base = main
+  - name: db113hold
+    queue_conditions:
+      - label = db113-hold-go
+    merge_conditions:
+      - label = db113-hold-merge
